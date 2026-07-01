@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "605638855736",
+    "project_id": "pust-notifi",
+    "storage_bucket": "pust-notifi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:605638855736:android:a82601cd34a0aa2bbbaacd",
+        "android_client_info": {
+          "package_name": "com.example.push_noti"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARBSWNhpxcCX84vWuywGCgTv7p9Bh5pBc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
